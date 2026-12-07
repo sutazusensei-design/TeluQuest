@@ -1,0 +1,257 @@
+[
+  {
+    "poi_id": "poi_feb_06",
+    "location_name": "Fakultas Ekonomi dan Bisnis",
+    "mascot_name": "Kepi",
+    "latitude": -6.971438,
+    "longitude": 107.632013,
+    "trigger_radius_m": 20.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Halo! Aku Kepi, si kepiting cuan dari Fakultas Ekonomi dan Bisnis.",
+    "description": "Fakultas Ekonomi dan Bisnis (FEB) Telkom University mendidik mahasiswa di bidang manajemen, bisnis, dan akuntansi.",
+    "fun_facts": [
+      "Gedung Manterawu berisi kantor administrasi FEB, dan di gedung yang sama juga ada perpustakaan Telkom University.",
+      "Salah satu gedung FEB bernama Miossu, diambil dari nama pulau tak berpenghuni di ujung terluar Provinsi Papua Barat.",
+      "Telkom University juga punya kampus di Gegerkalong, Bandung, yang terutama dipakai untuk S2 Manajemen dan kelas internasional S1 Manajemen."
+    ],
+    "source_urls": [
+      "https://it.telkomuniversity.ac.id/en/telkom-university-building/",
+      "https://www.gramedia.com/pendidikan/universitas/universitas-telkom",
+      "https://www.openstreetmap.org/ (koordinat dari data gedung OSM, diambil 2026-11-24)"
+    ],
+    "category": "Fakultas",
+    "card_color": "#F2A93B",
+    "model_file": "poi_feb_06.zip",
+    "portrait_file": "poi_feb_06.png",
+    "fbx_source": "FEB_Mascot.fbx"
+  },
+  {
+    "poi_id": "poi_fit_04",
+    "location_name": "Fakultas Ilmu Terapan",
+    "mascot_name": "Fitto",
+    "latitude": -6.97318018474265,
+    "longitude": 107.63262822883634,
+    "trigger_radius_m": 30.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Hai! Aku Fitto dari Fakultas Ilmu Terapan.",
+    "description": "Fakultas Ilmu Terapan (FIT), atau School of Applied Science, adalah fakultas Telkom University yang berfokus pada pendidikan vokasi: program diploma dan sarjana terapan.",
+    "fun_facts": [
+      "FIT berasal dari Politeknik Telkom, salah satu dari empat institusi yang bergabung membentuk Telkom University.",
+      "Telkom University lahir dari gabungan empat institusi: IT Telkom, IM Telkom, STISI Telkom, dan Politeknik Telkom.",
+      "Contoh program studinya: D3 Teknologi Telekomunikasi, D3 Teknologi Komputer, D3 Rekayasa Perangkat Lunak Aplikasi, dan S1 Terapan Teknologi Rekayasa Multimedia.",
+      "Sebagai fakultas vokasi, kurikulum FIT memberi porsi praktik yang besar dibanding teori."
+    ],
+    "source_urls": [
+      "https://sas.telkomuniversity.ac.id/",
+      "https://io.telkomuniversity.ac.id/id/school/faculty-of-telkom-applied-science/",
+      "https://www.gramedia.com/pendidikan/universitas/universitas-telkom"
+    ],
+    "category": "Fakultas",
+    "card_color": "#3FA7D6",
+    "model_file": "poi_fit_04.zip",
+    "portrait_file": "poi_fit_04.png",
+    "fbx_source": "FIT_Mascot.fbx"
+  },
+  {
+    "poi_id": "poi_fik_07",
+    "location_name": "Fakultas Industri Kreatif (Gedung Sebatik)",
+    "mascot_name": "Tinta",
+    "latitude": -6.972104,
+    "longitude": 107.631337,
+    "trigger_radius_m": 20.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Hai! Aku Tinta, si kuas kreatif dari Fakultas Industri Kreatif.",
+    "description": "Fakultas Industri Kreatif (FIK) adalah rumah bagi mahasiswa seni dan desain di Telkom University. Gedungnya bernama Gedung Sebatik.",
+    "fun_facts": [
+      "Nama Sebatik diambil dari pulau di lepas pantai timur Kalimantan, yang berada di perbatasan Indonesia dan Malaysia.",
+      "FIK berakar dari STISI Telkom, salah satu dari empat institusi yang bergabung membentuk Telkom University."
+    ],
+    "source_urls": [
+      "https://greencampus.telkomuniversity.ac.id/?p=190",
+      "https://it.telkomuniversity.ac.id/en/telkom-university-building/",
+      "https://www.openstreetmap.org/ (koordinat dari data gedung OSM, diambil 2026-11-24)"
+    ],
+    "category": "Fakultas",
+    "card_color": "#9B5DE5",
+    "model_file": "poi_fik_07.zip",
+    "portrait_file": "poi_fik_07.png",
+    "fbx_source": "FIK_Macot.fbx"
+  },
+  {
+    "poi_id": "poi_tult_fif_08",
+    "location_name": "Fakultas Informatika (Gedung TULT)",
+    "mascot_name": "Kibo",
+    "latitude": -6.968946,
+    "longitude": 107.628098,
+    "trigger_radius_m": 40.0,
+    "exit_hysteresis_m": 5.0,
+    "greeting": "Halo! Aku Kibo, si penjaga keyboard dari Fakultas Informatika.",
+    "description": "Fakultas Informatika (FIF) mendidik mahasiswa di bidang ilmu komputer dan rekayasa perangkat lunak. Kini FIF berkantor di gedung TULT.",
+    "fun_facts": [
+      "Gedung TULT (Telkom University Landmark Tower) setinggi 20 lantai menaungi tiga fakultas: Informatika, Teknik Elektro, dan Rekayasa Industri.",
+      "Di gedung TULT kamu bisa bertemu tiga maskot sekaligus. Tekan tombol \"Maskot lain\" untuk bergantian menemui mereka."
+    ],
+    "source_urls": [
+      "https://repository.telkomuniversity.ac.id/pustaka/files/239400/bab1/perancangan-ulang-fakultas-informatika-telkom-university-landmark-tower-dengan-pendekatan-biophilic-dalam-bentuk-buku-karya-ilmiah.pdf",
+      "https://www.openstreetmap.org/ (koordinat dari data gedung OSM, diambil 2026-11-24)"
+    ],
+    "category": "Fakultas",
+    "card_color": "#E36414",
+    "model_file": "poi_tult_fif_08.zip",
+    "portrait_file": "poi_tult_fif_08.png",
+    "fbx_source": "InformaticsMascot.fbx"
+  },
+  {
+    "poi_id": "poi_fks_05",
+    "location_name": "Fakultas Komunikasi dan Ilmu Sosial",
+    "mascot_name": "Komi",
+    "latitude": -6.97182423367451,
+    "longitude": 107.63283501349093,
+    "trigger_radius_m": 20.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Halo! Aku Komi dari Fakultas Komunikasi dan Ilmu Sosial.",
+    "description": "Fakultas Komunikasi dan Ilmu Sosial (FKS), yang sebelumnya dikenal sebagai Fakultas Komunikasi dan Bisnis (FKB), mendidik mahasiswa di bidang komunikasi, media digital, dan ilmu sosial.",
+    "fun_facts": [
+      "Program studinya meliputi S1 Ilmu Komunikasi, S1 Digital Public Relations, S1 Digital Content Broadcasting, S1 Psikologi, dan S2 Ilmu Komunikasi.",
+      "Beberapa program studi di FKS sudah meraih akreditasi Unggul dan A.",
+      "Salah satu program studi FKS bahkan telah meraih akreditasi internasional dari IABEE."
+    ],
+    "source_urls": [
+      "https://telkomuniversity.ac.id/en/school-of-communication-and-social-sciences/"
+    ],
+    "category": "Fakultas",
+    "card_color": "#F15BB5",
+    "model_file": "poi_fks_05.zip",
+    "portrait_file": "poi_fks_05.png",
+    "fbx_source": "FKS_Mascot.fbx"
+  },
+  {
+    "poi_id": "poi_tult_fri_10",
+    "location_name": "Fakultas Rekayasa Industri (Gedung TULT)",
+    "mascot_name": "Gerigi",
+    "latitude": -6.968946,
+    "longitude": 107.628098,
+    "trigger_radius_m": 40.0,
+    "exit_hysteresis_m": 5.0,
+    "greeting": "Halo! Aku Gerigi, si mesin rajin dari Fakultas Rekayasa Industri.",
+    "description": "Fakultas Rekayasa Industri (FRI) mendidik mahasiswa di bidang teknik industri dan sistem informasi. Kini FRI berkantor di gedung TULT dan menempati beberapa lantainya.",
+    "fun_facts": [
+      "Gedung TULT (Telkom University Landmark Tower) setinggi 20 lantai menaungi tiga fakultas: Informatika, Teknik Elektro, dan Rekayasa Industri.",
+      "Sebelum pindah ke TULT, FRI menempati Gedung C (Karang), dan punya Laboratorium Proses Manufaktur di Gedung Mangudu."
+    ],
+    "source_urls": [
+      "https://repository.telkomuniversity.ac.id/pustaka/files/239400/bab1/perancangan-ulang-fakultas-informatika-telkom-university-landmark-tower-dengan-pendekatan-biophilic-dalam-bentuk-buku-karya-ilmiah.pdf",
+      "https://openlibrary.telkomuniversity.ac.id/pustaka/files/187558/bab1/perancangan-desain-monitoring-jaringan-komputer-untuk-perawatan-yang-mudah-di-telkom-university-landmark-tower-tult-.pdf",
+      "https://www.openstreetmap.org/ (koordinat dari data gedung OSM, diambil 2026-11-24)"
+    ],
+    "category": "Fakultas",
+    "card_color": "#6C757D",
+    "model_file": "poi_tult_fri_10.zip",
+    "portrait_file": "poi_tult_fri_10.png",
+    "fbx_source": "FRI_Mascot.fbx"
+  },
+  {
+    "poi_id": "poi_tult_fte_09",
+    "location_name": "Fakultas Teknik Elektro (Gedung TULT)",
+    "mascot_name": "Volta",
+    "latitude": -6.968946,
+    "longitude": 107.628098,
+    "trigger_radius_m": 40.0,
+    "exit_hysteresis_m": 5.0,
+    "greeting": "Halo! Aku Volta, si penuh energi dari Fakultas Teknik Elektro.",
+    "description": "Fakultas Teknik Elektro (FTE) mendidik mahasiswa di bidang elektro, telekomunikasi, dan komputer. Kini FTE berkantor di gedung TULT.",
+    "fun_facts": [
+      "Gedung TULT (Telkom University Landmark Tower) setinggi 20 lantai menaungi tiga fakultas: Informatika, Teknik Elektro, dan Rekayasa Industri.",
+      "Sebelum pindah ke TULT, FTE menempati Gedung N, O, dan P (Barung, Ararkula, dan Deli) di bagian selatan kampus."
+    ],
+    "source_urls": [
+      "https://repository.telkomuniversity.ac.id/pustaka/files/239400/bab1/perancangan-ulang-fakultas-informatika-telkom-university-landmark-tower-dengan-pendekatan-biophilic-dalam-bentuk-buku-karya-ilmiah.pdf",
+      "https://it.telkomuniversity.ac.id/en/telkom-university-building/",
+      "https://www.openstreetmap.org/ (koordinat dari data gedung OSM, diambil 2026-11-24)"
+    ],
+    "category": "Fakultas",
+    "card_color": "#F9C80E",
+    "model_file": "poi_tult_fte_09.zip",
+    "portrait_file": "poi_tult_fte_09.png",
+    "fbx_source": "FTE_Mascot.fbx"
+  },
+  {
+    "poi_id": "poi_puti_11",
+    "location_name": "PuTI (Gedung Panambulai)",
+    "mascot_name": "Dita",
+    "latitude": -6.975783,
+    "longitude": 107.63068,
+    "trigger_radius_m": 20.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Halo! Aku Dita, robot penjaga jaringan dari PuTI.",
+    "description": "Direktorat Pusat Teknologi Informasi (PuTI) mengelola layanan teknologi informasi Telkom University. Kantornya ada di Gedung Panambulai.",
+    "fun_facts": [
+      "Gedung Panambulai dulunya bernama Gedung D, lalu berganti nama menjadi Panambulai pada tahun 2015.",
+      "PuTI mengelola jaringan Wi-Fi kampus seperti TelU-Connect, TelU-Guest, dan Eduroam."
+    ],
+    "source_urls": [
+      "https://it.telkomuniversity.ac.id/en/?p=92086",
+      "https://manmuti.telkomuniversity.ac.id/?p=137869",
+      "https://servicedesk.telkomuniversity.ac.id/wp-content/uploads/2026/05/4.-Materi-Visitasi-dan-Sharing-Knowledge-FK-25-Mei-2026.pdf",
+      "https://www.openstreetmap.org/ (koordinat dari data gedung OSM, diambil 2026-11-24)"
+    ],
+    "category": "Layanan",
+    "card_color": "#00A6A6",
+    "model_file": "poi_puti_11.zip",
+    "portrait_file": "poi_puti_11.png",
+    "fbx_source": "Robot_PUTI.fbx"
+  },
+  {
+    "poi_id": "poi_situ_tekno_02",
+    "location_name": "Situ Tekno (Danau Galau Tel-U)",
+    "mascot_name": "Tirta",
+    "latitude": -6.973255,
+    "longitude": 107.63178,
+    "trigger_radius_m": 20.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Halo! Aku Tirta, penjaga Situ Tekno.",
+    "description": "Situ Tekno (Situ Techno) adalah danau buatan Telkom University yang dibuat sejak 2007. Tujuan utamanya adalah menampung dan menahan air (retensi air) demi konservasi air kampus.",
+    "fun_facts": [
+      "Air Situ Tekno berasal dari saluran irigasi sawah, air hujan, dan air limbah gedung di sekitarnya, yang disaring dulu sebelum masuk ke danau.",
+      "Danau ini menjadi titik akhir penampungan air dari seluruh area kampus Telkom University.",
+      "Air dari Situ Tekno dipakai lagi untuk menyiram taman dan ruang hijau kampus.",
+      "Mahasiswa Telkom University pernah membuat proyek IoT untuk memantau ketinggian dan kualitas air danau ini."
+    ],
+    "source_urls": [
+      "https://sdgs.telkomuniversity.ac.id/wp-content/uploads/2022/11/2021-SDG6-Langkah-Telkom-University-dalam-Konservasi-Air.pdf",
+      "https://greencampus.telkomuniversity.ac.id/en/water/"
+    ],
+    "category": "Landmark",
+    "card_color": "#2D7DD2",
+    "model_file": "poi_situ_tekno_02.zip",
+    "portrait_file": "poi_situ_tekno_02.png",
+    "fbx_source": "SituTelkom_Mascot.fbx"
+  },
+  {
+    "poi_id": "poi_open_library_03",
+    "location_name": "Telkom University Open Library",
+    "mascot_name": "Oplib",
+    "latitude": -6.971592626686949,
+    "longitude": 107.63239051349093,
+    "trigger_radius_m": 20.0,
+    "exit_hysteresis_m": 3.0,
+    "greeting": "Halo! Aku Oplib, penjaga Open Library Telkom University.",
+    "description": "Open Library adalah perpustakaan pusat Telkom University. Lokasi utamanya ada di Gedung Manterawu lantai 5, dengan konsep perpustakaan 'green futuristic'.",
+    "fun_facts": [
+      "Saat diresmikan, Open Library disebut berdiri di area seluas 3.200 meter persegi dengan kapasitas sekitar 1.000 orang.",
+      "Di sini ada ruang diskusi yang bisa direservasi, mini teater, area multimedia, dan Reading Area dengan Kindle untuk membaca e-book.",
+      "Open Library bukan cuma tempat pinjam buku: kamu juga bisa cek similarity (Turnitin), mengunggah karya ilmiah, dan mengakses koleksi digital.",
+      "Jam buka Open Library di Gedung Manterawu: Senin-Jumat 08.00-19.30, Sabtu 08.00-13.00."
+    ],
+    "source_urls": [
+      "https://openlibrary.telkomuniversity.ac.id/home/servicesandfacilities.html",
+      "https://news.detik.com/berita-jawa-barat/d-3429207/begini-suasana-perpustakaan-keren-di-telkom-university-bandung",
+      "https://telkomuniversity.ac.id/en/telkom-telkom-university-library-launches-open-library"
+    ],
+    "category": "Perpustakaan",
+    "card_color": "#E5383B",
+    "model_file": "poi_open_library_03.zip",
+    "portrait_file": "poi_open_library_03.png",
+    "fbx_source": "OpenLibrary_Mascot.fbx"
+  }
+]

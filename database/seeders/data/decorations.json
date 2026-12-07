@@ -1,0 +1,74 @@
+[
+  {
+    "type": "frame",
+    "name": "Polaroid",
+    "file": "frame_polaroid.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "frame",
+    "name": "Merah Tel-U",
+    "file": "frame_merah-tel-u.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "frame",
+    "name": "Ceria",
+    "file": "frame_ceria.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "sticker",
+    "name": "Bintang",
+    "file": "sticker_bintang.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "sticker",
+    "name": "Hati",
+    "file": "sticker_hati.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "sticker",
+    "name": "Kilau",
+    "file": "sticker_kilau.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "sticker",
+    "name": "Mahkota",
+    "file": "sticker_mahkota.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "sticker",
+    "name": "Jejak",
+    "file": "sticker_jejak.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  },
+  {
+    "type": "sticker",
+    "name": "Senyum",
+    "file": "sticker_senyum.png",
+    "scale_mode": "sliced",
+    "border_scale": 1.0,
+    "default_size": 260.0
+  }
+]

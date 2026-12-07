@@ -1,0 +1,244 @@
+name: 'Foto AR'
+description: |-
+
+  Foto yang diambil pemain bersama maskot. Foto yang disembunyikan admin (moderasi) tidak ikut terkirim.
+endpoints:
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/v1/me/photos
+    metadata:
+      custom: []
+      groupName: 'Foto AR'
+      groupDescription: |-
+
+        Foto yang diambil pemain bersama maskot. Foto yang disembunyikan admin (moderasi) tidak ikut terkirim.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Foto saya'
+      description: ''
+      authenticated: true
+      deprecated: false
+    headers:
+      Authorization: 'Bearer {TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"data":[{"id":12,"client_id":"20261207_101500_123_ab12cd","poi_id":"poi_tult_fif_08","url":"http://localhost:8000/storage/photos/1/abc.jpg","thumb_url":"http://localhost:8000/storage/photos/1/abc_thumb.jpg","status":"visible","taken_at":"2026-12-07T10:15:00+07:00","created_at":"2026-12-07T10:16:00+07:00"}]}'
+        headers: []
+        description: ''
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer 3V5EgbkvZcDPa166h8fd4ae'
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/v1/photos
+    metadata:
+      custom: []
+      groupName: 'Foto AR'
+      groupDescription: |-
+
+        Foto yang diambil pemain bersama maskot. Foto yang disembunyikan admin (moderasi) tidak ikut terkirim.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Unggah foto'
+      description: |-
+        Kirim sebagai `multipart/form-data`. Aplikasi sudah membuat thumbnail sendiri (±360 px),
+        jadi server tidak perlu mengolah gambar. `client_id` = ID foto di galeri aplikasi (unggah ulang aman).
+      authenticated: true
+      deprecated: false
+    headers:
+      Authorization: 'Bearer {TOKEN}'
+      Content-Type: multipart/form-data
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      image:
+        custom: []
+        name: image
+        description: 'Foto akhir (JPG/PNG, maks 8 MB).'
+        required: true
+        example: null
+        type: file
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      thumbnail:
+        custom: []
+        name: thumbnail
+        description: 'Thumbnail (JPG/PNG, maks 1 MB).'
+        required: false
+        example: null
+        type: file
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: true
+        deprecated: false
+      client_id:
+        custom: []
+        name: client_id
+        description: 'ID foto di aplikasi.'
+        required: true
+        example: 20261207_101500_123_ab12cd
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        deprecated: false
+      poi_id:
+        custom: []
+        name: poi_id
+        description: 'Monster di foto.'
+        required: false
+        example: poi_tult_fif_08
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: true
+        deprecated: false
+      taken_at:
+        custom: []
+        name: taken_at
+        description: 'Waktu foto diambil (ISO-8601).'
+        required: false
+        example: '2026-12-07T10:15:00+07:00'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: true
+        deprecated: false
+      width:
+        custom: []
+        name: width
+        description: 'Lebar foto (px).'
+        required: false
+        example: 1080
+        type: integer
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: true
+        deprecated: false
+      height:
+        custom: []
+        name: height
+        description: 'Tinggi foto (px).'
+        required: false
+        example: 2280
+        type: integer
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: true
+        deprecated: false
+    cleanBodyParameters:
+      client_id: 20261207_101500_123_ab12cd
+      poi_id: poi_tult_fif_08
+      taken_at: '2026-12-07T10:15:00+07:00'
+      width: 1080
+      height: 2280
+    fileParameters:
+      image: null
+      thumbnail: null
+    responses:
+      -
+        custom: []
+        status: 201
+        content: '{"data":{"id":12,"client_id":"20261207_101500_123_ab12cd","poi_id":"poi_tult_fif_08","url":"http://localhost:8000/storage/photos/1/abc.jpg","thumb_url":"http://localhost:8000/storage/photos/1/abc_thumb.jpg","status":"visible","taken_at":"2026-12-07T10:15:00+07:00","created_at":"2026-12-07T10:16:00+07:00"},"new_achievements":[]}'
+        headers: []
+        description: ''
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer 3V5EgbkvZcDPa166h8fd4ae'
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/me/photos/{id}'
+    metadata:
+      custom: []
+      groupName: 'Foto AR'
+      groupDescription: |-
+
+        Foto yang diambil pemain bersama maskot. Foto yang disembunyikan admin (moderasi) tidak ikut terkirim.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Hapus foto saya'
+      description: ''
+      authenticated: true
+      deprecated: false
+    headers:
+      Authorization: 'Bearer {TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the photo.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      photo:
+        custom: []
+        name: photo
+        description: 'ID foto.'
+        required: true
+        example: 12
+        type: integer
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+      photo: 12
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"message":"Foto dihapus."}'
+        headers: []
+        description: ''
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer 3V5EgbkvZcDPa166h8fd4ae'
+    controller: null
+    method: null
+    route: null
