@@ -20,6 +20,9 @@ if [ "$ADMINS" = "0" ]; then
     php artisan db:seed --force
 fi
 
+# Akun presentasi (Demo Mode): selalu dipastikan ada, sandi mengikuti DEMO_TESTER_PASSWORD
+php artisan db:seed --class=DemoTesterSeeder --force || true
+
 # Opsional: segarkan tanggal data demo setiap kali server (re)start
 if [ "$DEMO_REFRESH_ON_BOOT" = "true" ]; then
     php artisan demo:refresh --force || true

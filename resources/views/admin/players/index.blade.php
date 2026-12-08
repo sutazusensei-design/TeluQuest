@@ -46,6 +46,7 @@
                                         <div class="flex items-center gap-2 font-medium">
                                             {{ $p->name }}
                                             @if ($p->isSuspended())<x-badge tone="danger">Disuspend</x-badge>@endif
+                                            @if ($p->is_demo_tester)<x-badge tone="lime">Demo Mode</x-badge>@endif
                                         </div>
                                         <div class="truncate text-xs text-ink-3">{{ $p->email }}</div>
                                     </div>

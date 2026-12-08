@@ -6,6 +6,9 @@
 <x-layouts.admin :title="$player->name">
     <x-page-header :title="$player->name" :subtitle="$player->email" :back="route('admin.players.index')">
         <x-slot:actions>
+            @if ($player->is_demo_tester)
+                <x-badge tone="lime">Akun presentasi · Demo Mode</x-badge>
+            @endif
             @if ($player->isSuspended())
                 <form method="POST" action="{{ route('admin.players.unsuspend', $player) }}">@csrf
                     <button class="btn btn-primary"><x-icon name="check" class="size-4" /> Aktifkan kembali</button>

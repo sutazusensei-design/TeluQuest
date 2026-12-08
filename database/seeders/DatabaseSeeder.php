@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             ContentSeeder::class,
             AchievementSeeder::class,
             AnnouncementSeeder::class,
+            DemoTesterSeeder::class,
         ]);
 
         if (filter_var(env('SEED_DEMO', true), FILTER_VALIDATE_BOOLEAN)) {

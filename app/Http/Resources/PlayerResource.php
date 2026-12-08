@@ -15,6 +15,8 @@ class PlayerResource extends JsonResource
             'name' => $this->name,
             'email' => $this->email,
             'avatar_url' => $this->avatar_url,
+            // true = akun presentasi: aplikasi menampilkan menu "Demo Mode"
+            'is_demo' => (bool) $this->is_demo_tester,
             'created_at' => $this->created_at?->toIso8601String(),
             'stats' => [
                 'monsters_captured' => $this->captures()->count(),

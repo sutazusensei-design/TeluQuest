@@ -48,7 +48,8 @@ ADMIN_EMAIL=admin@teluquest.test
 ADMIN_PASSWORD=ganti-sandi-admin
 SEED_DEMO=true
 PLAYER_DEMO_PASSWORD=teluquest123
-ACCEPT_MOCK_CAPTURES=true
+ACCEPT_MOCK_CAPTURES=false
+DEMO_TESTER_PASSWORD=ganti-sandi-presenter
 GOOGLE_CLIENT_IDS=
 ```
 

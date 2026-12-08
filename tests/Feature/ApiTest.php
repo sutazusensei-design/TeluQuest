@@ -108,6 +108,25 @@ class ApiTest extends TestCase
             ->assertUnprocessable()->assertJsonValidationErrors('latitude');
     }
 
+    public function test_demo_mode_capture_only_for_demo_tester_accounts(): void
+    {
+        $this->monster();
+        config(['geoar.accept_mock_captures' => false]);
+        $far = ['poi_id' => 'poi_test_01', 'latitude' => -6.9779, 'longitude' => 107.6281, 'accuracy_m' => 5, 'via_mock' => true];
+
+        Sanctum::actingAs(User::create(['name' => 'Biasa', 'email' => 'b@test.id']));
+        $this->getJson('/api/v1/me')->assertJsonPath('data.is_demo', false);
+        $this->postJson('/api/v1/captures', $far)->assertUnprocessable()->assertJsonValidationErrors('via_mock');
+
+        $this->seed(\Database\Seeders\DemoTesterSeeder::class);
+        $presenter = User::where('email', 'presenter1@teluquest.test')->firstOrFail();
+        Sanctum::actingAs($presenter);
+        $this->getJson('/api/v1/me')->assertJsonPath('data.is_demo', true);
+        $this->postJson('/api/v1/captures', $far)->assertCreated()->assertJsonPath('is_new', true);
+
+        $this->assertSame(3, User::where('is_demo_tester', true)->count());
+    }
+
     public function test_capture_nearby_unlocks_dex_and_achievement_and_is_idempotent(): void
     {
         $this->monster();

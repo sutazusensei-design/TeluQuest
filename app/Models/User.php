@@ -30,6 +30,7 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'suspended_at' => 'datetime',
             'last_active_at' => 'datetime',
+            'is_demo_tester' => 'boolean',
             'password' => 'hashed',
         ];
     }

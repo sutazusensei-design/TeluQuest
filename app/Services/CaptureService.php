@@ -33,8 +33,9 @@ class CaptureService
         }
         $clientId = $data['client_id'] ?? null;
 
-        if ($viaMock && ! config('geoar.accept_mock_captures')) {
-            throw ValidationException::withMessages(['via_mock' => 'Tangkapan dari mode simulasi tidak diterima.']);
+        // Tangkapan simulasi (Demo Mode) hanya untuk akun presentasi, kecuali diizinkan global lewat ACCEPT_MOCK_CAPTURES
+        if ($viaMock && ! $user->is_demo_tester && ! config('geoar.accept_mock_captures')) {
+            throw ValidationException::withMessages(['via_mock' => 'Tangkapan dari mode simulasi hanya untuk akun demo.']);
         }
 
         $distance = ($lat !== null && $lon !== null) ? Geo::distance($lat, $lon, $monster->latitude, $monster->longitude) : null;

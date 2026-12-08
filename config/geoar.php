@@ -13,6 +13,6 @@ return [
     // Validasi tangkapan: jarak maksimum = radius monster + akurasi GPS (dibatasi) + toleransi
     'capture_tolerance_m' => (float) env('CAPTURE_TOLERANCE_M', 15),
     'capture_max_accuracy_bonus_m' => (float) env('CAPTURE_MAX_ACCURACY_BONUS_M', 25),
-    // Tangkapan dari mode simulasi/demo aplikasi (via_mock) diterima? (true untuk demo kelas)
-    'accept_mock_captures' => (bool) env('ACCEPT_MOCK_CAPTURES', true),
+    // Tangkapan simulasi (via_mock) dari akun BIASA diterima? Akun demo (is_demo_tester) selalu diterima.
+    'accept_mock_captures' => (bool) env('ACCEPT_MOCK_CAPTURES', false),
 ];
